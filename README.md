@@ -9,11 +9,7 @@
 
 <img src="https://img.shields.io/badge/♡-cuties:-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> <a href="https://github.com/L0VES1CKk"><img src="https://img.shields.io/badge/boyfie-rgba(0,0,0,0)?style=flat-square" /></a> <a href="https://github.com/yoshilnqw"><img src="https://img.shields.io/badge/yoshi-rgba(0,0,0,0)?style=flat-square" /></a> <a href="https://github.com/doomsdayduo"><img src="https://img.shields.io/badge/spokey-rgba(0,0,0,0)?style=flat-square" /></a> <a href="https://github.com/rottingecho"><img src="https://img.shields.io/badge/chase-rgba(0,0,0,0)?style=flat-square" /></a> <a href="https://github.com/beauty-clown"><img src="https://img.shields.io/badge/mori-rgba(0,0,0,0)?style=flat-square" /></a> <a href="https://github.com/ellernates"><img src="https://img.shields.io/badge/eric-rgba(0,0,0,0)?style=flat-square" /></a> +
 
- wwiiipp
-
- kk
-
- mhm
-       </td>
+<img src="https://www.image2url.com/r2/default/images/1797516344574-e76de4df-3b1f-45bf-9c4c-23fd27940829.gif" alt="meow" width="130"/>ㅤㅤ ‿‿ ㅤㅤ<img src="https://www.image2url.com/r2/default/images/1797516527719-a0178d2c-fd8b-4f87-924f-bde5a7aaf1e7.gif" alt="meow" width="130"/>
+     </td>
     </tr>
   </table>
